@@ -1,5 +1,11 @@
 ---
 layout: exam
+
+marks: 43
+
+2 mark qns: 12
+
+wrongs: q6, q8, q17, q18, q19, q20, q26, q30, q31, q32, q34, q36, q37, q38, q39, q40, q42, q44
 ---
 
 # Practice Exam 1
